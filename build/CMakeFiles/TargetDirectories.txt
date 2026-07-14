@@ -1,0 +1,3 @@
+/home/marti/proy/card/build/CMakeFiles/card.dir
+/home/marti/proy/card/build/CMakeFiles/edit_cache.dir
+/home/marti/proy/card/build/CMakeFiles/rebuild_cache.dir

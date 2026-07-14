@@ -1,0 +1,9 @@
+# ninja log v5
+2	100	1784050180887943817	CMakeFiles/card.dir/vendor/imgui/imgui_impl_sdlrenderer3.cpp.o	f20e59fefa58a4b4
+2	114	1784050180901003409	CMakeFiles/card.dir/vendor/imgui/imgui_impl_sdl3.cpp.o	68d838c681938548
+2	1227	1784050182012547413	CMakeFiles/card.dir/vendor/imgui/imgui_widgets.cpp.o	27b9be47e43f036e
+2	726	1784050181513056047	CMakeFiles/card.dir/vendor/imgui/imgui_tables.cpp.o	20470eb9ccdb8484
+1	1015	1784050181801497326	CMakeFiles/card.dir/vendor/imgui/imgui_draw.cpp.o	b55a50b2b4e4f8d6
+3	459	1784050206794682959	CMakeFiles/card.dir/src/main.cpp.o	4c059a3b09aa3873
+1	1467	1784050182251802823	CMakeFiles/card.dir/vendor/imgui/imgui.cpp.o	4fbb6381c6b80ae2
+460	534	1784050206866835717	card	fe42f0257ec8c00c

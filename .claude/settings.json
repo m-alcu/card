@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd /home/marti/proy/card/assets/lena512.bmp)",
+      "Bash(cmake -S /home/marti/proy/card -B /home/marti/proy/card/build)",
+      "Bash(cmake --build /home/marti/proy/card/build -j)",
+      "Bash(timeout 5 ./build/card)",
+      "Bash(wmctrl -l)",
+      "Bash(wait)"
+    ]
+  }
+}
