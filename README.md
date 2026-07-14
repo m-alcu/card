@@ -2,6 +2,8 @@
 
 An interactive demo of the **CARD** (cardinality-based) dithering algorithm — a modern C++20 port of an old Turbo C program (`CARD512.C`). It loads a grayscale image (`assets/lena512.bmp`), quantizes it from 256 gray levels down to a small number of output levels (`Ng`) using the CARD algorithm, and shows the original and the dithered result side by side. Two sliders let you change `Ng` (number of output levels) and `p` (rounding parameter) and re-dither in real time.
 
+![lenna example - view](assets/Screen.png)
+
 Built with [SDL3](https://libsdl.org/) for windowing/rendering and [Dear ImGui](https://github.com/ocornut/imgui) (vendored in `vendor/imgui`) for the UI.
 
 ## Project layout
