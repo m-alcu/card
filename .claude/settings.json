@@ -6,7 +6,10 @@
       "Bash(cmake --build /home/marti/proy/card/build -j)",
       "Bash(timeout 5 ./build/card)",
       "Bash(wmctrl -l)",
-      "Bash(wait)"
+      "Bash(wait)",
+      "WebFetch(domain:www.sciencedirect.com)",
+      "WebFetch(domain:dblp.uni-trier.de)",
+      "WebFetch(domain:dblp.org)"
     ]
   }
 }

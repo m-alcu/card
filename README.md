@@ -99,6 +99,12 @@ Compared with error diffusion, CARD is local (each block is independent, so it p
 
 For display, the resulting levels `0 … Ng−1` are expanded back to `0 … 255` via `v ↦ round(v·255/(Ng−1))`.
 
+## Reference
+
+The algorithm was introduced in:
+
+> [1] Y.-C. Hsueh, M.-G. Chern, and C.-H. Chu, "Image requantization by cardinality distribution," *Computers & Graphics*, vol. 15, no. 3, pp. 397–405, 1991, doi: [10.1016/0097-8493(91)90010-F](https://doi.org/10.1016/0097-8493(91)90010-F).
+
 ## Controls
 
 - **Ng (output gray levels):** 2 – 32. At `Ng = 2` you get pure black-and-white halftoning.
