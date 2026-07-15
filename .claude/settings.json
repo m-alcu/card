@@ -9,7 +9,9 @@
       "Bash(wait)",
       "WebFetch(domain:www.sciencedirect.com)",
       "WebFetch(domain:dblp.uni-trier.de)",
-      "WebFetch(domain:dblp.org)"
+      "WebFetch(domain:dblp.org)",
+      "WebFetch(domain:library.imaging.org)",
+      "Bash(pdftotext -l 1 \"/home/marti/.claude/projects/-home-marti-proy-card/ecc53c77-e816-4fc9-a328-1535d02d9a7a/tool-results/webfetch-1784060032816-4d6zjx.pdf\" -)"
     ]
   }
 }
